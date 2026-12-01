@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이백오십 — 마감·신고</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Inter, system-ui, sans-serif; background: #f5f5f5; color: #0a0a0a; display: flex; justify-content: center; }
+  .screen { width: 390px; min-height: 844px; background: #ffffff; display: flex; flex-direction: column; position: relative; padding-bottom: 96px; }
+  .num { font-variant-numeric: tabular-nums; }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  .badge { border-radius: 9999px; padding: 2px 10px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+  .tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 500; color: #737373; text-decoration: none; }
+  .chip { height: 32px; padding: 0 12px; border-radius: 9999px; border: 1px solid #e5e5e5; background: #ffffff; font-size: 13px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; color: #171717; flex-shrink: 0; }
+  .chip.on { background: #171717; color: #fafafa; border-color: #171717; }
+  .muted { font-size: 12px; color: #737373; }
+  .card { border: 1px solid #e5e5e5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .li { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .ico { width: 40px; height: 40px; border-radius: 10px; background: #f5f5f5; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 13px; font-weight: 700; }
+  .bar { height: 8px; border-radius: 9999px; background: #f5f5f5; overflow: hidden; display: flex; }
+  .sec { font-size: 13px; font-weight: 600; padding: 0 20px; margin: 24px 0 4px; }
+  .btn { height: 44px; border-radius: 8px; font-size: 14px; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main class="screen">
+  <div style="height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:14px;font-weight:600;"><span class="num">14:00</span><span style="display:flex;gap:6px;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/></svg><svg width="20" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2"/><line x1="22" x2="22" y1="11" y2="13"/></svg></span></div>
+  <header style="padding:8px 20px 16px;">
+    <div class="muted">결제일이 올해 안에 들어와야 올해 손익</div>
+    <h1 style="font-size:24px;font-weight:600;letter-spacing:-0.025em;margin-top:2px;">마감·신고</h1>
+  </header>
+
+  <div class="sec" style="margin-top:0;">올해 귀속 마지막 매도일</div>
+  <section style="padding:8px 20px 0;display:flex;flex-direction:column;gap:8px;">
+    <div class="card" style="padding:16px;gap:10px;border-color:#171717;">
+      <div class="row">
+        <div style="display:flex;align-items:center;gap:10px;"><span class="ico" style="width:36px;height:36px;">US</span><div><div style="font-size:15px;font-weight:600;">미국</div><div class="muted">T+1 결제</div></div></div>
+        <span class="badge num" style="background:#171717;color:#fafafa;">D-29</span>
+      </div>
+      <div style="font-size:14px;line-height:20px;">현지 <b style="font-weight:600;">12/30(수)</b> 체결분까지 = 한국시간 12/30 밤 ~ 12/31 새벽 장</div>
+      <div class="muted">12/31(목) 현지 체결분은 결제일이 1/4 → 내년 귀속</div>
+    </div>
+    <div class="card" style="padding:16px;gap:10px;">
+      <div class="row">
+        <div style="display:flex;align-items:center;gap:10px;"><span class="ico" style="width:36px;height:36px;">JP</span><div><div style="font-size:15px;font-weight:600;">일본</div><div class="muted">T+2 결제 · 연말 휴장</div></div></div>
+        <span class="badge num" style="background:#f5f5f5;color:#171717;border:1px solid #e5e5e5;">D-27</span>
+      </div>
+      <div style="font-size:14px;line-height:20px;">현지 <b style="font-weight:600;">12/28(월)</b> 체결분까지</div>
+    </div>
+    <div class="muted" style="padding:0 4px;">휴장일·결제 규칙 프리셋 내장 · 정확한 날짜는 쓰는 증권사 공지로 한 번 더 확인</div>
+  </section>
+
+  <div class="sec">알림</div>
+  <section style="padding:0 20px;">
+    <div class="li" style="border-top:none;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      <div style="flex:1;"><div style="font-size:15px;font-weight:500;">마감 7일 전 · 1일 전</div><div class="muted">남은 공제액 같이 알려줌</div></div>
+      <span style="width:44px;height:24px;border-radius:9999px;background:#171717;display:flex;align-items:center;padding:2px;justify-content:flex-end;"><span style="width:20px;height:20px;border-radius:9999px;background:#fff;"></span></span>
+    </div>
+    <div class="li">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/></svg>
+      <div style="flex:1;"><div style="font-size:15px;font-weight:500;">한 달 넘게 안 적은 증권사</div><div class="muted">합산 누락 방지</div></div>
+      <span style="width:44px;height:24px;border-radius:9999px;background:#171717;display:flex;align-items:center;padding:2px;justify-content:flex-end;"><span style="width:20px;height:20px;border-radius:9999px;background:#fff;"></span></span>
+    </div>
+  </section>
+
+  <div class="sec">내년 5월 신고 준비</div>
+  <section style="padding:8px 20px 0;">
+    <div class="card" style="padding:16px;gap:12px;">
+      <div class="row"><span style="font-size:14px;font-weight:600;">확정신고 2027.05.31(월)까지</span><span class="badge" style="background:#f5f5f5;color:#171717;">신고 대상 아님 예상</span></div>
+      <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;">
+        <div style="display:flex;gap:8px;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>증권사 3곳 손익 합산 완료</div>
+        <div style="display:flex;gap:8px;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg><span style="color:#737373;">대행 맡길 1곳 정하기 (3월 신청 시작)</span></div>
+        <div style="display:flex;gap:8px;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg><span style="color:#737373;">나머지 증권사 거래내역서 받아두기</span></div>
+      </div>
+      <a class="btn" href="home.html" style="background:#f5f5f5;color:#171717;border:1px solid #e5e5e5;">증권사별 합산표 이미지로 저장</a>
+    </div>
+  </section>
+  <nav style="position:absolute;left:0;right:0;bottom:0;height:76px;border-top:1px solid #e5e5e5;background:#fff;display:flex;padding:10px 0 20px;">
+    <a class="tab" href="home.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>올해 손익</a>
+    <a class="tab" href="sim.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg>팔면 어때</a>
+    <a class="tab" href="deadline.html" style="color:#171717;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>마감·신고</a>
+  </nav>
+</main>
+</body>
+</html>

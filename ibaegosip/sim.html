@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이백오십 — 팔면 어때</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Inter, system-ui, sans-serif; background: #f5f5f5; color: #0a0a0a; display: flex; justify-content: center; }
+  .screen { width: 390px; min-height: 844px; background: #ffffff; display: flex; flex-direction: column; position: relative; padding-bottom: 96px; }
+  .num { font-variant-numeric: tabular-nums; }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  .badge { border-radius: 9999px; padding: 2px 10px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+  .tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 500; color: #737373; text-decoration: none; }
+  .chip { height: 32px; padding: 0 12px; border-radius: 9999px; border: 1px solid #e5e5e5; background: #ffffff; font-size: 13px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; color: #171717; flex-shrink: 0; }
+  .chip.on { background: #171717; color: #fafafa; border-color: #171717; }
+  .muted { font-size: 12px; color: #737373; }
+  .card { border: 1px solid #e5e5e5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .li { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .ico { width: 40px; height: 40px; border-radius: 10px; background: #f5f5f5; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 13px; font-weight: 700; }
+  .bar { height: 8px; border-radius: 9999px; background: #f5f5f5; overflow: hidden; display: flex; }
+  .sec { font-size: 13px; font-weight: 600; padding: 0 20px; margin: 24px 0 4px; }
+  .btn { height: 44px; border-radius: 8px; font-size: 14px; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main class="screen">
+  <div style="height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:14px;font-weight:600;"><span class="num">14:00</span><span style="display:flex;gap:6px;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/></svg><svg width="20" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2"/><line x1="22" x2="22" y1="11" y2="13"/></svg></span></div>
+  <header style="padding:8px 20px 16px;display:flex;align-items:center;gap:12px;">
+    <a href="home.html" style="width:40px;height:40px;border-radius:8px;border:1px solid #e5e5e5;display:flex;align-items:center;justify-content:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></a>
+    <div>
+      <div class="muted">매도 시뮬레이터 · 실제 주문 아님</div>
+      <h1 style="font-size:20px;font-weight:600;letter-spacing:-0.025em;">팔면 어때?</h1>
+    </div>
+  </header>
+
+  <div style="display:flex;gap:8px;padding:0 20px;">
+    <span class="chip on">공제 채우기</span><span class="chip">손실로 상쇄</span><span class="chip">직접 고르기</span>
+  </div>
+
+  <section style="padding:16px 20px 0;">
+    <div class="card">
+      <div class="row">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span class="ico" style="width:36px;height:36px;">NV</span>
+          <div><div style="font-size:15px;font-weight:600;">NVDA</div><div class="muted">키움 · 22주 보유 · 평단 $118.40</div></div>
+        </div>
+        <span class="badge" style="background:#f0fdf4;color:#15803d;">+53.7%</span>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;display:flex;flex-direction:column;gap:4px;"><span class="muted">현재가 (직접 입력)</span><div class="num" style="height:40px;border:1px solid #e5e5e5;border-radius:8px;padding:0 12px;display:flex;align-items:center;font-size:14px;">$182.00</div></div>
+        <div style="flex:1;display:flex;flex-direction:column;gap:4px;"><span class="muted">환율</span><div class="num" style="height:40px;border:1px solid #e5e5e5;border-radius:8px;padding:0 12px;display:flex;align-items:center;font-size:14px;">1,450원</div></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div class="row"><span style="font-size:13px;font-weight:500;">몇 주 팔까</span><span class="num" style="font-size:20px;font-weight:700;">8주</span></div>
+        <div style="position:relative;height:24px;display:flex;align-items:center;">
+          <div style="height:6px;width:100%;border-radius:9999px;background:#f5f5f5;"></div>
+          <div style="position:absolute;left:0;height:6px;width:36%;border-radius:9999px;background:#171717;"></div>
+          <div style="position:absolute;left:calc(36% - 10px);width:20px;height:20px;border-radius:9999px;background:#fff;border:2px solid #171717;box-shadow:0 1px 3px rgba(0,0,0,0.1);"></div>
+          <div style="position:absolute;left:calc(37% - 1px);top:-2px;width:2px;height:28px;background:#22c55e;"></div>
+        </div>
+        <div class="row muted"><span>0</span><span style="color:#15803d;font-weight:500;">공제 딱 맞춤: 8.2주</span><span>22</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:16px 20px 0;">
+    <div style="border-radius:12px;background:#f5f5f5;padding:16px;display:flex;flex-direction:column;gap:10px;">
+      <div class="row" style="font-size:14px;"><span style="color:#737373;">이번 매도 차익</span><span class="num" style="font-weight:600;">+737,760원</span></div>
+      <div class="row" style="font-size:14px;"><span style="color:#737373;">수수료·환전 추정</span><span class="num" style="font-weight:600;">−3,700원</span></div>
+      <div style="height:1px;background:#e5e5e5;"></div>
+      <div class="row" style="font-size:14px;"><span style="color:#737373;">올해 손익 → 매도 후</span><span class="num" style="font-weight:600;">1,742,000 → 2,476,060</span></div>
+      <div class="bar" style="background:#e5e5e5;"><div style="width:69.7%;background:#171717;"></div><div style="width:29.4%;background:#22c55e;"></div></div>
+      <div class="row" style="font-size:14px;"><span style="color:#737373;">예상 세금</span><span class="num" style="font-weight:700;color:#15803d;">0원 유지</span></div>
+    </div>
+  </section>
+
+  <section style="padding:12px 20px 0;">
+    <div style="display:flex;gap:10px;align-items:flex-start;padding:14px;border-radius:12px;border:1px solid #e5e5e5;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px;"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+      <div style="font-size:13px;line-height:19px;">
+        <b style="font-weight:600;">팔고 바로 다시 사면</b> 새 평단 $182로 바뀌어서 내년에 같은 값에 팔 때 <b class="num" style="font-weight:600;">약 16.2만원</b> 세금이 줄어.
+        <div class="muted" style="margin-top:4px;">22% × 737,760원 기준 · 환율 1,450원 가정 · 재매수 시 수수료 별도</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:16px 20px 0;display:flex;gap:8px;">
+    <a class="btn" href="deadline.html" style="flex:1;background:#f5f5f5;color:#171717;border:1px solid #e5e5e5;">마감일 확인</a>
+    <a class="btn" href="home.html" style="flex:1.4;background:#171717;color:#fafafa;">팔았어, 기록하기</a>
+  </section>
+  <nav style="position:absolute;left:0;right:0;bottom:0;height:76px;border-top:1px solid #e5e5e5;background:#fff;display:flex;padding:10px 0 20px;">
+    <a class="tab" href="home.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>올해 손익</a>
+    <a class="tab" href="sim.html" style="color:#171717;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg>팔면 어때</a>
+    <a class="tab" href="deadline.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>마감·신고</a>
+  </nav>
+</main>
+</body>
+</html>
