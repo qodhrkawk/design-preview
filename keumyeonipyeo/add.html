@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>크면입혀 - 옷 넣기</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f5f5f5;color:#0a0a0a;display:flex;justify-content:center}
+.app{width:390px;min-height:844px;background:#ffffff;display:flex;flex-direction:column;position:relative}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:16px}
+.badge{display:inline-flex;align-items:center;border-radius:9999px;padding:2px 10px;font-size:12px;font-weight:500;background:#f5f5f5;color:#171717}
+.muted{color:#737373;font-size:14px;line-height:20px}
+.chip{height:36px;padding:0 14px;border:1px solid #e5e5e5;border-radius:9999px;background:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;color:#171717}
+.chip.on{background:#171717;border-color:#171717;color:#fafafa}
+.label{font-size:14px;font-weight:500;line-height:20px}
+.row{display:flex;align-items:center;justify-content:space-between}
+.tabbar{position:sticky;bottom:0;margin-top:auto;border-top:1px solid #e5e5e5;background:#fff;display:flex;height:64px}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;color:#737373;text-decoration:none}
+.tabbar a.on{color:#0a0a0a;font-weight:600}
+svg{flex-shrink:0}
+</style></head>
+<body><main class="app">
+<header class="row" style="padding:16px 20px">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+  <h1 style="font-size:17px;font-weight:600">기다리는 옷 넣기</h1>
+  <span class="muted">3벌 연속</span>
+</header>
+<section style="padding:0 20px 20px;display:flex;flex-direction:column;gap:20px">
+  <div style="display:flex;gap:8px">
+    <div style="flex:1;height:120px;border-radius:12px;background:#e7e5e4;display:flex;align-items:center;justify-content:center;color:#57534e;font-size:13px">📷 패딩 점퍼</div>
+    <div style="width:84px;height:120px;border:1px dashed #e5e5e5;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#737373;font-size:12px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#737373" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>사진 생략</div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">누구 옷?</span>
+    <div style="display:flex;gap:8px"><span class="chip on">서아</span><span class="chip">도윤</span><span class="chip">아무나 먼저</span></div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">라벨 사이즈</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip">100</span><span class="chip">110</span><span class="chip">120</span><span class="chip on">130</span><span class="chip">140</span><span class="chip">S/M/L…</span></div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">계절</span>
+    <div style="display:flex;gap:8px"><span class="chip">봄·가을</span><span class="chip">여름</span><span class="chip on">겨울</span><span class="chip">사계절</span></div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">어디서 왔어?</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip">미리 산 것</span><span class="chip on">물려받음</span><span class="chip">선물</span></div>
+    <input value="사촌언니 지우네" style="height:40px;border:1px solid #e5e5e5;border-radius:8px;padding:8px 12px;font-size:14px">
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">어느 박스에 넣어?</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip">📦 B 안방 위칸</span><span class="chip">📦 C 베란다</span><span class="chip on">📦 D 다용도실</span><span class="chip">+ 새 박스</span></div>
+  </div>
+
+  <!-- verdict -->
+  <div class="card" style="background:#f5f5f5;border-color:#e5e5e5;display:flex;flex-direction:column;gap:10px">
+    <div class="row">
+      <span style="font-size:14px;font-weight:600">언제 입힐 수 있나</span>
+      <span class="badge" style="background:#dcfce7;color:#166534">2028 겨울 ✅</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px;text-align:center">
+      <div style="background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:8px 4px"><div style="color:#737373">2026 겨울</div><div style="font-weight:600;margin-top:2px">112cm · 큼</div></div>
+      <div style="background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:8px 4px"><div style="color:#737373">2027 겨울</div><div style="font-weight:600;margin-top:2px">118cm · 큼</div></div>
+      <div style="background:#171717;color:#fafafa;border-radius:8px;padding:8px 4px"><div style="color:#a3a3a3">2028 겨울</div><div style="font-weight:600;margin-top:2px">124cm · 딱</div></div>
+    </div>
+    <p class="muted" style="font-size:12px">2028년 11월 초에 "D박스 꺼낼 때" 알림 보낼게요. 키를 새로 재면 자동으로 다시 계산돼요.</p>
+  </div>
+
+  <button style="height:48px;border-radius:8px;border:0;background:#171717;color:#fafafa;font-size:15px;font-weight:500">넣고 다음 옷</button>
+</section>
+<nav class="tabbar">
+  <a href="home.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>홈</a>
+  <a href="add.html" class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>옷 넣기</a>
+  <a href="shop.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>살 때 계산</a>
+  <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg>박스</a>
+</nav>
+</main></body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>크면입혀 - 홈</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f5f5f5;color:#0a0a0a;display:flex;justify-content:center}
+.app{width:390px;min-height:844px;background:#ffffff;display:flex;flex-direction:column;position:relative}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:16px}
+.badge{display:inline-flex;align-items:center;border-radius:9999px;padding:2px 10px;font-size:12px;font-weight:500;background:#f5f5f5;color:#171717}
+.muted{color:#737373;font-size:14px;line-height:20px}
+.chip{height:36px;padding:0 14px;border:1px solid #e5e5e5;border-radius:9999px;background:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;color:#171717}
+.chip.on{background:#171717;border-color:#171717;color:#fafafa}
+.label{font-size:14px;font-weight:500;line-height:20px}
+.row{display:flex;align-items:center;justify-content:space-between}
+.tabbar{position:sticky;bottom:0;margin-top:auto;border-top:1px solid #e5e5e5;background:#fff;display:flex;height:64px}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;color:#737373;text-decoration:none}
+.tabbar a.on{color:#0a0a0a;font-weight:600}
+svg{flex-shrink:0}
+</style></head>
+<body><main class="app">
+<header class="row" style="padding:16px 20px">
+  <div style="display:flex;flex-direction:column;gap:2px">
+    <span class="muted" style="font-size:12px">12월 7일 · 겨울</span>
+    <h1 style="font-size:20px;line-height:28px;font-weight:600">기다리는 옷 23벌</h1>
+  </div>
+  <div style="display:flex;gap:6px">
+    <span class="chip on" style="height:32px">서아 5세</span>
+    <span class="chip" style="height:32px">도윤 2세</span>
+  </div>
+</header>
+
+<section style="padding:0 20px 20px;display:flex;flex-direction:column;gap:12px">
+  <!-- height card -->
+  <div class="card" style="background:#171717;border-color:#171717;color:#fafafa;display:flex;flex-direction:column;gap:12px">
+    <div class="row">
+      <span style="font-size:14px;color:#a3a3a3">서아 지금 키</span>
+      <span style="font-size:12px;color:#a3a3a3">11/20 잼 · 연 6.2cm</span>
+    </div>
+    <div class="row" style="align-items:flex-end">
+      <div style="font-size:30px;line-height:36px;font-weight:700;letter-spacing:-0.025em">112cm</div>
+      <span class="badge" style="background:#262626;color:#fafafa">지금 맞는 사이즈 110</span>
+    </div>
+    <!-- size ruler -->
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <div style="position:relative;height:8px;background:#262626;border-radius:9999px">
+        <div style="position:absolute;left:0;width:48%;height:8px;background:#fafafa;border-radius:9999px"></div>
+        <div style="position:absolute;left:48%;top:-4px;width:2px;height:16px;background:#22c55e"></div>
+      </div>
+      <div class="row" style="font-size:11px;color:#a3a3a3"><span>100</span><span>110</span><span>120 (6월~)</span><span>130 (내년 말~)</span></div>
+    </div>
+  </div>
+
+  <!-- alert: missing -->
+  <div class="card" style="border-color:#f59e0b;background:#fffbeb;display:flex;flex-direction:column;gap:10px">
+    <div style="display:flex;gap:8px;align-items:center">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></svg>
+      <span style="font-size:15px;font-weight:600">지금 맞는데 박스에 있어요 · 4벌</span>
+    </div>
+    <p class="muted" style="color:#92400e">110 겨울옷이 이번 겨울이 마지막이에요. 이번에 안 꺼내면 못 입혀요.</p>
+    <div style="display:flex;gap:8px;overflow:hidden">
+      <div style="width:64px;height:64px;border-radius:8px;background:#e7e5e4;display:flex;align-items:center;justify-content:center;font-size:11px;color:#57534e">패딩</div>
+      <div style="width:64px;height:64px;border-radius:8px;background:#e0e7ff;display:flex;align-items:center;justify-content:center;font-size:11px;color:#3730a3">기모바지</div>
+      <div style="width:64px;height:64px;border-radius:8px;background:#fce7f3;display:flex;align-items:center;justify-content:center;font-size:11px;color:#9d174d">니트</div>
+      <div style="width:64px;height:64px;border-radius:8px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-size:12px;color:#737373">+1</div>
+    </div>
+    <div class="row">
+      <span class="muted" style="font-size:12px;color:#92400e">📦 B박스 · 안방 옷장 위칸</span>
+      <button style="height:36px;padding:0 14px;border-radius:8px;border:0;background:#171717;color:#fafafa;font-size:14px;font-weight:500">꺼냈어요</button>
+    </div>
+  </div>
+
+  <!-- next season -->
+  <div class="card" style="display:flex;flex-direction:column;gap:12px">
+    <div class="row">
+      <h2 style="font-size:16px;font-weight:600">다음 시즌에 꺼낼 옷</h2>
+      <span class="muted" style="font-size:12px">2027 봄 · 3월 알림</span>
+    </div>
+    <div class="row" style="padding:10px 0;border-top:1px solid #f5f5f5">
+      <div style="display:flex;flex-direction:column;gap:2px"><span class="label">110 봄 · 7벌</span><span class="muted" style="font-size:12px">📦 C박스 · 베란다 수납장</span></div>
+      <span class="badge" style="background:#dcfce7;color:#166534">딱 맞음</span>
+    </div>
+    <div class="row" style="padding:10px 0;border-top:1px solid #f5f5f5">
+      <div style="display:flex;flex-direction:column;gap:2px"><span class="label">120 봄 · 3벌</span><span class="muted" style="font-size:12px">사촌언니 물려받음 · 📦 D박스</span></div>
+      <span class="badge">살짝 큼 · 가을에 딱</span>
+    </div>
+  </div>
+
+  <!-- missed risk -->
+  <div class="card" style="display:flex;flex-direction:column;gap:10px">
+    <div class="row">
+      <h2 style="font-size:16px;font-weight:600">계절이 안 맞는 옷</h2>
+      <span class="badge" style="background:#fee2e2;color:#991b1b">2벌</span>
+    </div>
+    <div class="row">
+      <div style="display:flex;flex-direction:column;gap:2px"><span class="label">120 수영복 (선물)</span><span class="muted" style="font-size:12px">2027 여름엔 커요 · 2028 여름엔 작아요</span></div>
+      <span class="muted" style="font-size:12px;text-align:right">도윤이 몫<br>으로 넘기기</span>
+    </div>
+  </div>
+
+  <div class="row" style="padding:4px 2px">
+    <span class="muted" style="font-size:12px">작아져서 정리할 옷 9벌 → 물려주기 리스트</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#737373" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+  </div>
+</section>
+<nav class="tabbar">
+  <a href="home.html" class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>홈</a>
+  <a href="add.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>옷 넣기</a>
+  <a href="shop.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>살 때 계산</a>
+  <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg>박스</a>
+</nav>
+</main></body></html>
