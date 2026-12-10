@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이번단 - 규칙 넣기</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f5f5f5;color:#0a0a0a;display:flex;justify-content:center}
+.app{width:390px;min-height:844px;background:#ffffff;display:flex;flex-direction:column;position:relative}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:16px}
+.badge{display:inline-flex;align-items:center;gap:4px;border-radius:9999px;padding:2px 10px;font-size:12px;font-weight:500;background:#f5f5f5;color:#171717}
+.muted{color:#737373;font-size:14px;line-height:20px}
+.chip{height:36px;padding:0 14px;border:1px solid #e5e5e5;border-radius:9999px;background:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;color:#171717}
+.chip.on{background:#171717;border-color:#171717;color:#fafafa}
+.label{font-size:14px;font-weight:500;line-height:20px}
+.row{display:flex;align-items:center;justify-content:space-between}
+.input{height:40px;border:1px solid #e5e5e5;border-radius:8px;padding:8px 12px;font-size:14px;display:flex;align-items:center;background:#fff}
+.btn{height:44px;border-radius:8px;border:0;background:#171717;color:#fafafa;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn2{height:44px;border-radius:8px;border:1px solid #e5e5e5;background:#f5f5f5;color:#171717;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabbar{position:sticky;bottom:0;margin-top:auto;border-top:1px solid #e5e5e5;background:#fff;display:flex;height:64px}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;color:#737373;text-decoration:none}
+.tabbar a.on{color:#0a0a0a;font-weight:600}
+svg{flex-shrink:0}
+</style></head>
+<body><main class="app">
+<header class="row" style="padding:16px 20px">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+  <h1 style="font-size:17px;font-weight:600">도안 규칙 넣기</h1>
+  <span style="font-size:14px;font-weight:500;color:#737373">취소</span>
+</header>
+<section style="padding:0 20px 16px;display:flex;flex-direction:column;gap:18px">
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">규칙 종류</span>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span class="chip on">줄임</span><span class="chip">늘림</span><span class="chip">무늬 반복</span><span class="chip">한 번만</span>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <span class="label">도안 표기 그대로</span>
+    <div class="input" style="height:56px;font-size:24px;font-weight:700;letter-spacing:0.05em;border-color:#171717;border-width:2px">6-1-8</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span class="badge">6단마다</span><span class="badge">1코씩</span><span class="badge">8번</span>
+      <span class="badge" style="background:#fff;border:1px solid #e5e5e5">+ 이어서 4-1-2</span>
+    </div>
+  </div>
+  <div style="display:flex;gap:8px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px"><span class="label">시작 단</span><div class="input">41단</div></div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px"><span class="label">어디서</span><div class="input">양 끝</div></div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:6px">
+    <span class="label">이 규칙 이름</span>
+    <div class="input">진동 줄임</div>
+  </div>
+
+  <div class="card" style="background:#f5f5f5;display:flex;flex-direction:column;gap:10px">
+    <div class="row"><span style="font-size:14px;font-weight:600">미리보기</span><span class="muted" style="font-size:12px">시작 코 62</span></div>
+    <div style="display:flex;gap:4px;flex-wrap:wrap">
+      <span class="badge" style="background:#171717;color:#fafafa">41</span><span class="badge" style="background:#171717;color:#fafafa">47</span><span class="badge" style="background:#171717;color:#fafafa">53</span><span class="badge" style="background:#171717;color:#fafafa">59</span><span class="badge" style="background:#171717;color:#fafafa">65</span><span class="badge" style="background:#171717;color:#fafafa">71</span><span class="badge" style="background:#171717;color:#fafafa">77</span><span class="badge" style="background:#171717;color:#fafafa">83</span>
+    </div>
+    <div class="row" style="font-size:14px"><span>끝나는 단</span><span style="font-weight:600">83단</span></div>
+    <div class="row" style="font-size:14px"><span>줄어드는 코</span><span style="font-weight:600">62 → 46코 (양 끝 -16)</span></div>
+    <div style="display:flex;gap:8px;align-items:flex-start;padding-top:8px;border-top:1px solid #e5e5e5">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      <span style="font-size:13px;color:#92400e;line-height:18px">도안의 끝 코 수(48코)와 2코 달라요. "양 끝"이 아니라 "한쪽"인지 확인해보세요.</span>
+    </div>
+  </div>
+  <div class="row" style="font-size:13px;color:#737373"><span>"6단마다"를 7단째에 하는 방식으로 계산 (바꾸기)</span></div>
+</section>
+<section style="padding:0 20px 20px;margin-top:auto"><button class="btn" style="width:100%;height:48px">단 지도에 추가</button></section>
+<nav class="tabbar">
+<a href="home.html" class="T1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>이번 단</a>
+<a href="map.html" class="T2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-6"/></svg>지도</a>
+<a href="rule.html" class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>규칙</a>
+<a href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>작품</a>
+</nav></main></body></html>
