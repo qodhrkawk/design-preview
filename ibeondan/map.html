@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이번단 - 단 지도</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f5f5f5;color:#0a0a0a;display:flex;justify-content:center}
+.app{width:390px;min-height:844px;background:#ffffff;display:flex;flex-direction:column;position:relative}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:16px}
+.badge{display:inline-flex;align-items:center;gap:4px;border-radius:9999px;padding:2px 10px;font-size:12px;font-weight:500;background:#f5f5f5;color:#171717}
+.muted{color:#737373;font-size:14px;line-height:20px}
+.chip{height:36px;padding:0 14px;border:1px solid #e5e5e5;border-radius:9999px;background:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;color:#171717}
+.chip.on{background:#171717;border-color:#171717;color:#fafafa}
+.label{font-size:14px;font-weight:500;line-height:20px}
+.row{display:flex;align-items:center;justify-content:space-between}
+.input{height:40px;border:1px solid #e5e5e5;border-radius:8px;padding:8px 12px;font-size:14px;display:flex;align-items:center;background:#fff}
+.btn{height:44px;border-radius:8px;border:0;background:#171717;color:#fafafa;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn2{height:44px;border-radius:8px;border:1px solid #e5e5e5;background:#f5f5f5;color:#171717;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabbar{position:sticky;bottom:0;margin-top:auto;border-top:1px solid #e5e5e5;background:#fff;display:flex;height:64px}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;color:#737373;text-decoration:none}
+.tabbar a.on{color:#0a0a0a;font-weight:600}
+svg{flex-shrink:0}
+</style></head>
+<body><main class="app">
+<header style="padding:16px 20px;display:flex;flex-direction:column;gap:4px">
+  <span class="muted" style="font-size:12px">서아 겨울 조끼 · 앞판</span>
+  <h1 style="font-size:20px;line-height:28px;font-weight:600">단 지도</h1>
+  <span class="muted">도안 규칙 3개를 한 줄로 펼쳤어요</span>
+</header>
+<section style="padding:0 20px 12px;display:flex;gap:6px;flex-wrap:wrap">
+  <span class="chip on" style="height:32px"><span style="width:8px;height:8px;border-radius:9999px;background:#fafafa"></span>진동 6-1-8</span>
+  <span class="chip" style="height:32px"><span style="width:8px;height:8px;border-radius:9999px;background:#3b82f6"></span>꽈배기 8단 반복</span>
+  <span class="chip" style="height:32px"><span style="width:8px;height:8px;border-radius:9999px;background:#f59e0b"></span>앞목 2-2-1, 2-1-3</span>
+</section>
+
+<section style="padding:0 20px 12px">
+  <div class="card" style="border-color:#f59e0b;background:#fffbeb;display:flex;gap:10px;padding:12px 14px">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></svg>
+    <div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:14px;font-weight:600">53단·59단에 할 일이 겹쳐요</span><span class="muted" style="color:#92400e;font-size:13px">진동 줄임과 앞목 줄임이 같은 단에 와요. 도안의 "동시에"가 여기예요.</span></div>
+  </div>
+</section>
+
+<section style="padding:0 20px 16px;display:flex;flex-direction:column">
+  <div class="row" style="padding:8px 0;border-bottom:1px solid #e5e5e5;font-size:12px;color:#737373"><span style="width:48px">단</span><span style="flex:1">할 일</span><span>코 수</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">41</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#171717;color:#fafafa">양끝 -1</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">42</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">43</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">44</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">45</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;opacity:.4"><span style="width:48px;font-size:14px;font-weight:600">46</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">60</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;background:#f5f5f5;border-radius:8px;padding:10px 8px;border:2px solid #171717"><span style="width:48px;font-size:14px;font-weight:600">47</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#171717;color:#fafafa">양끝 -1</span><span class="badge" style="background:#dbeafe;color:#1e40af">꽈배기 교차</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">48</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">49</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">50</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">51</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">52</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">58</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;background:#fffbeb"><span style="width:48px;font-size:14px;font-weight:600">53</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#171717;color:#fafafa">양끝 -1</span><span class="badge" style="background:#fef3c7;color:#92400e">앞목 -2 (가운데 코막음)</span></div><span class="muted" style="font-size:13px">54</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">54</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">54</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">55</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#dbeafe;color:#1e40af">꽈배기 교차</span><span class="badge" style="background:#fef3c7;color:#92400e">앞목 -1</span></div><span class="muted" style="font-size:13px">53</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">56</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">53</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">57</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#fef3c7;color:#92400e">앞목 -1</span></div><span class="muted" style="font-size:13px">52</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;"><span style="width:48px;font-size:14px;font-weight:600">58</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="muted" style="font-size:13px">그냥 뜨기</span></div><span class="muted" style="font-size:13px">52</span></div>
+<div class="row" style="padding:10px 0;border-bottom:1px solid #f5f5f5;background:#fffbeb"><span style="width:48px;font-size:14px;font-weight:600">59</span><div style="flex:1;display:flex;gap:4px;flex-wrap:wrap"><span class="badge" style="background:#171717;color:#fafafa">양끝 -1</span><span class="badge" style="background:#fef3c7;color:#92400e">앞목 -1</span></div><span class="muted" style="font-size:13px">49</span></div>
+  <span class="muted" style="text-align:center;font-size:12px;padding-top:10px">90단까지 · 할 일 있는 단 21개 · 오늘 진도 47단</span>
+</section>
+<nav class="tabbar">
+<a href="home.html" class="T1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>이번 단</a>
+<a href="map.html" class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-6"/></svg>지도</a>
+<a href="rule.html" class="T3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>규칙</a>
+<a href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>작품</a>
+</nav></main></body></html>
